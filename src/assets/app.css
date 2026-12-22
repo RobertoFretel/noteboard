@@ -1,0 +1,9 @@
+/* Shared stylesheet for every generated page.
+ * Bundled by the build script into dist/assets/app.css.
+ * Keep these imports in sync with the theme wired in src/astryx-themes.ts. */
+@import "@astryxdesign/core/reset.css";
+@import "@astryxdesign/core/astryx.css";
+@import "@astryxdesign/theme-neutral/theme.css";
+@import "@astryxdesign/theme-neutral/fonts.css";
+/* Your own overrides last, so they win over the theme. */
+@import "./index.css";
